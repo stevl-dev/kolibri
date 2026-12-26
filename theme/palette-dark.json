@@ -1,0 +1,40 @@
+{
+  "name": "Kolibri Dark",
+  "appearance": "dark",
+  "roles": {
+    "keyword": "crown",
+    "function": "flame",
+    "type": "turquoise",
+    "string": "emerald",
+    "constant": "lichen",
+    "property": "cerulean",
+    "macro": "gold",
+    "escape": "fuchsia",
+    "heading": "crown",
+    "link": "cerulean",
+    "error": "ruby",
+    "highlight": "flame",
+    "accent": "crown"
+  },
+  "accents": {
+    "flame": { "hex": "#eb9070", "l": 0.74, "c": 0.12, "h": 40 },
+    "gold": { "hex": "#d1ab6a", "l": 0.76, "c": 0.094, "h": 80 },
+    "lichen": { "hex": "#bfc572", "l": 0.8, "c": 0.106, "h": 112 },
+    "emerald": { "hex": "#6db272", "l": 0.7, "c": 0.115, "h": 146 },
+    "turquoise": { "hex": "#6ab4b2", "l": 0.72, "c": 0.074, "h": 194 },
+    "cerulean": { "hex": "#83bdf5", "l": 0.78, "c": 0.1, "h": 248 },
+    "crown": { "hex": "#a19bdc", "l": 0.72, "c": 0.093, "h": 288 },
+    "fuchsia": { "hex": "#df80b9", "l": 0.72, "c": 0.135, "h": 344 },
+    "ruby": { "hex": "#dc5d5d", "l": 0.64, "c": 0.16, "h": 23 }
+  },
+  "neutrals": {
+    "base": { "hex": "#0e0d0b", "l": 0.16, "c": 0.004, "h": 75 },
+    "bg": { "hex": "#181715", "l": 0.205, "c": 0.004, "h": 75 },
+    "raised": { "hex": "#242321", "l": 0.255, "c": 0.004, "h": 75 },
+    "border": { "hex": "#2c2b29", "l": 0.29, "c": 0.004, "h": 75 },
+    "muted": { "hex": "#5c5a58", "l": 0.47, "c": 0.0048, "h": 75 },
+    "comment": { "hex": "#83807b", "l": 0.6, "c": 0.008, "h": 75 },
+    "subtle": { "hex": "#a6a4a2", "l": 0.72, "c": 0.004, "h": 75 },
+    "fg": { "hex": "#d5d4d2", "l": 0.87, "c": 0.0032, "h": 75 }
+  }
+}
